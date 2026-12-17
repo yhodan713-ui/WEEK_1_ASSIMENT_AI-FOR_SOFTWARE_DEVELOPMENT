@@ -1,0 +1,7 @@
+# AI Use-Case Brief: Early Crop Disease Detection for Smallholder Farmers
+
+* **The problem:** Crop diseases (such as Maize Lethal Necrosis or tomato blight) destroy a large portion of harvests each year. This disproportionately affects smallholder farmers across Kenya who rely on their yields for both food and income, and often lack quick access to agricultural extension officers.
+* **The prediction:** Given a smartphone photo of a plant leaf, the AI will classify whether the leaf is healthy or identify the specific disease affecting it, along with a recommended treatment.
+* **The data:** Labeled images of healthy and diseased crop leaves (e.g., maize, beans, tomatoes) captured under local field conditions and lighting. Data can come from open agricultural datasets (such as PlantVillage), Kenya Agricultural and Livestock Research Organization (KALRO) archives, and crowdsourced photos collected from local farmers.
+* **The paradigm:** **Supervised learning (classification)**. The model is trained on labeled leaf images where each photo is tagged with a known category (e.g., "Healthy", "Fall Armyworm", "Leaf Rust"), and its job is to assign new photos to one of those discrete classes.
+* **The risks:** If the training dataset mostly contains clear photos taken in well-lit labs or from other regions, the model may perform poorly on blurry photos from low-end smartphones or fail to recognize local disease variants. Misclassifying a disease could lead farmers to buy the wrong pesticides, wasting money and potentially harming their soil or crops.
